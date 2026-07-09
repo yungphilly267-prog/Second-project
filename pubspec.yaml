@@ -1,0 +1,38 @@
+name: hypercut
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.12.0
+
+dependencies:
+  ffmpeg_kit_flutter_new: ^4.3.2
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^3.3.2
+  go_router: ^17.3.0
+  google_generative_ai: ^0.4.7
+  image_picker: ^1.2.3
+  path_provider: ^2.1.6
+  purchases_flutter: ^10.4.1
+  share_plus: ^13.2.0
+  shared_preferences: ^2.5.5
+  video_player: ^2.11.1
+  whisper_flutter_new: ^1.0.1
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.4
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon.png"
+  adaptive_icon_background: "#00FF66"
+  adaptive_icon_foreground: "assets/icon.png"
